@@ -1,0 +1,178 @@
+[
+  {
+    "route": "/ikhtisar",
+    "nav_label": "Ikhtisar",
+    "screenshot": "screenshots/full page/01-ikhtisar-full-page.png",
+    "screenshot_16_9": "screenshots/16 9/01-ikhtisar-16-9.png",
+    "size_16_9_px": [
+      3840,
+      2160
+    ],
+    "overflow_16_9": false,
+    "state": "Initial route render",
+    "method": "Playwright Chromium full_page=True (1440px width, 2x scale) + 16:9 (1920x1080 CSS, 2x scale)",
+    "console_errors": [],
+    "page_errors": [],
+    "initial_layout": {
+      "url": "http://127.0.0.1:8509/",
+      "title": "Deep Autoencoder for Industrial Failure Detection",
+      "main_scroll_height": 1761,
+      "main_client_height": 1000,
+      "doc_scroll_width": 1440,
+      "window_inner_width": 1440,
+      "horizontal_overflow": false,
+      "plotly_charts": 0,
+      "dataframes": 0
+    },
+    "capture_viewport": {
+      "width": 1440,
+      "height": 2081,
+      "device_scale_factor": 2
+    },
+    "after_layout": {
+      "url": "http://127.0.0.1:8509/",
+      "title": "Deep Autoencoder for Industrial Failure Detection",
+      "main_scroll_height": 2081,
+      "main_client_height": 2081,
+      "doc_scroll_width": 1440,
+      "window_inner_width": 1440,
+      "horizontal_overflow": false,
+      "plotly_charts": 2,
+      "dataframes": 4
+    },
+    "image_width_px": 2880,
+    "image_height_px": 4162
+  },
+  {
+    "route": "/evaluasi",
+    "nav_label": "Evaluasi",
+    "screenshot": "screenshots/full page/02-evaluasi-full-page.png",
+    "screenshot_16_9": "screenshots/16 9/02-evaluasi-16-9.png",
+    "size_16_9_px": [
+      3840,
+      2160
+    ],
+    "overflow_16_9": false,
+    "state": "Default filter: Deep Autoencoder, All Types, All Modes",
+    "method": "Playwright Chromium full_page=True (1440px width, 2x scale) + 16:9 (1920x1080 CSS, 2x scale)",
+    "console_errors": [],
+    "page_errors": [],
+    "initial_layout": {
+      "url": "http://127.0.0.1:8509/evaluasi",
+      "title": "Deep Autoencoder for Industrial Failure Detection",
+      "main_scroll_height": 1834,
+      "main_client_height": 1000,
+      "doc_scroll_width": 1440,
+      "window_inner_width": 1440,
+      "horizontal_overflow": false,
+      "plotly_charts": 2,
+      "dataframes": 3
+    },
+    "capture_viewport": {
+      "width": 1440,
+      "height": 2154,
+      "device_scale_factor": 2
+    },
+    "after_layout": {
+      "url": "http://127.0.0.1:8509/evaluasi",
+      "title": "Deep Autoencoder for Industrial Failure Detection",
+      "main_scroll_height": 2154,
+      "main_client_height": 2154,
+      "doc_scroll_width": 1440,
+      "window_inner_width": 1440,
+      "horizontal_overflow": false,
+      "plotly_charts": 2,
+      "dataframes": 3
+    },
+    "image_width_px": 2880,
+    "image_height_px": 4308
+  },
+  {
+    "route": "/demo",
+    "nav_label": "Demo",
+    "screenshot": "screenshots/full page/03-demo-full-page.png",
+    "screenshot_16_9": "screenshots/16 9/03-demo-16-9.png",
+    "size_16_9_px": [
+      3840,
+      2160
+    ],
+    "overflow_16_9": false,
+    "state": "Loaded safe normal preset and executed live checkpoint inference",
+    "method": "Playwright Chromium full_page=True (1440px width, 2x scale) + 16:9 (1920x1080 CSS, 2x scale)",
+    "console_errors": [],
+    "page_errors": [],
+    "initial_layout": {
+      "url": "http://127.0.0.1:8509/demo",
+      "title": "Deep Autoencoder for Industrial Failure Detection",
+      "main_scroll_height": 1569,
+      "main_client_height": 1000,
+      "doc_scroll_width": 1440,
+      "window_inner_width": 1440,
+      "horizontal_overflow": false,
+      "plotly_charts": 1,
+      "dataframes": 1
+    },
+    "capture_viewport": {
+      "width": 1440,
+      "height": 1889,
+      "device_scale_factor": 2
+    },
+    "after_layout": {
+      "url": "http://127.0.0.1:8509/demo",
+      "title": "Deep Autoencoder for Industrial Failure Detection",
+      "main_scroll_height": 1889,
+      "main_client_height": 1889,
+      "doc_scroll_width": 1440,
+      "window_inner_width": 1440,
+      "horizontal_overflow": false,
+      "plotly_charts": 1,
+      "dataframes": 1
+    },
+    "image_width_px": 2880,
+    "image_height_px": 3778
+  },
+  {
+    "route": "/galeri-kesalahan",
+    "nav_label": "Galeri Kesalahan",
+    "screenshot": "screenshots/full page/04-galeri-kesalahan-full-page.png",
+    "screenshot_16_9": "screenshots/16 9/04-galeri-kesalahan-16-9.png",
+    "size_16_9_px": [
+      3840,
+      2160
+    ],
+    "overflow_16_9": false,
+    "state": "Default filter: Deep Autoencoder, All Errors (FP+FN), Download verified",
+    "method": "Playwright Chromium full_page=True (1440px width, 2x scale) + 16:9 (1920x1080 CSS, 2x scale)",
+    "console_errors": [],
+    "page_errors": [],
+    "initial_layout": {
+      "url": "http://127.0.0.1:8509/galeri-kesalahan",
+      "title": "Deep Autoencoder for Industrial Failure Detection",
+      "main_scroll_height": 1737,
+      "main_client_height": 1000,
+      "doc_scroll_width": 1440,
+      "window_inner_width": 1440,
+      "horizontal_overflow": false,
+      "plotly_charts": 1,
+      "dataframes": 2
+    },
+    "capture_viewport": {
+      "width": 1440,
+      "height": 2057,
+      "device_scale_factor": 2
+    },
+    "after_layout": {
+      "url": "http://127.0.0.1:8509/galeri-kesalahan",
+      "title": "Deep Autoencoder for Industrial Failure Detection",
+      "main_scroll_height": 2057,
+      "main_client_height": 2057,
+      "doc_scroll_width": 1440,
+      "window_inner_width": 1440,
+      "horizontal_overflow": false,
+      "plotly_charts": 1,
+      "dataframes": 2
+    },
+    "image_width_px": 2880,
+    "image_height_px": 4114
+  }
+]

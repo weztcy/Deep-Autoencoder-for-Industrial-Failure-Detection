@@ -1,0 +1,148 @@
+{
+  "dataset_path": "C:\\Users\\Dimas\\Documents\\ML\\deep-learning\\Deep Autoencoder for Industrial Failure Detection\\dataset\\ai4i2020.csv",
+  "sha256_verified": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "row_count_raw": 10000,
+  "row_count_after_cleaning": 10000,
+  "missing_values_per_column": {
+    "UDI": 0,
+    "Product ID": 0,
+    "Type": 0,
+    "Air temperature [K]": 0,
+    "Process temperature [K]": 0,
+    "Rotational speed [rpm]": 0,
+    "Torque [Nm]": 0,
+    "Tool wear [min]": 0,
+    "Machine failure": 0,
+    "TWF": 0,
+    "HDF": 0,
+    "PWF": 0,
+    "OSF": 0,
+    "RNF": 0
+  },
+  "total_missing_values": 0,
+  "udi_initially_monotonic": true,
+  "udi_non_unit_gaps": 0,
+  "sensor_stats": {
+    "Air temperature [K]": {
+      "min": 295.3,
+      "p05": 297.1,
+      "median": 300.1,
+      "mean": 300.00493,
+      "p95": 303.5,
+      "max": 304.5,
+      "std": 2.0002586829157516,
+      "iqr": 3.1999999999999886
+    },
+    "Process temperature [K]": {
+      "min": 305.7,
+      "p05": 307.7,
+      "median": 310.1,
+      "mean": 310.00555999999995,
+      "p95": 312.5,
+      "max": 313.8,
+      "std": 1.4837342191657208,
+      "iqr": 2.3000000000000114
+    },
+    "Rotational speed [rpm]": {
+      "min": 1168.0,
+      "p05": 1332.0,
+      "median": 1503.0,
+      "mean": 1538.7761,
+      "p95": 1868.0499999999993,
+      "max": 2886.0,
+      "std": 179.2840959134266,
+      "iqr": 189.0
+    },
+    "Torque [Nm]": {
+      "min": 3.8,
+      "p05": 23.5,
+      "median": 40.1,
+      "mean": 39.986909999999995,
+      "p95": 56.1,
+      "max": 76.6,
+      "std": 9.968933725121337,
+      "iqr": 13.599999999999994
+    },
+    "Tool wear [min]": {
+      "min": 0.0,
+      "p05": 9.950000000000045,
+      "median": 108.0,
+      "mean": 107.951,
+      "p95": 206.04999999999927,
+      "max": 253.0,
+      "std": 63.65414663663636,
+      "iqr": 109.0
+    }
+  },
+  "type_distribution": {
+    "L": {
+      "count": 6000,
+      "share": 0.6,
+      "failures": 235,
+      "failure_rate": 0.03916666666666667
+    },
+    "M": {
+      "count": 2997,
+      "share": 0.2997,
+      "failures": 83,
+      "failure_rate": 0.02769436102769436
+    },
+    "H": {
+      "count": 1003,
+      "share": 0.1003,
+      "failures": 21,
+      "failure_rate": 0.020937188434695914
+    }
+  },
+  "failure_mode_audit": {
+    "total_machine_failures": 339,
+    "total_normal": 9661,
+    "failure_rate": 0.0339,
+    "mode_counts": {
+      "TWF": 46,
+      "HDF": 115,
+      "PWF": 95,
+      "OSF": 98,
+      "RNF": 19
+    },
+    "mode_counts_with_machine_failure_1": {
+      "TWF": 46,
+      "HDF": 115,
+      "PWF": 95,
+      "OSF": 98,
+      "RNF": 1
+    },
+    "mode_counts_with_machine_failure_0": {
+      "TWF": 0,
+      "HDF": 0,
+      "PWF": 0,
+      "OSF": 0,
+      "RNF": 18
+    },
+    "multi_mode_rows": 24,
+    "inconsistent_row_count": 27,
+    "mode_flag_without_machine_failure_count": 18,
+    "machine_failure_without_mode_flag_count": 9
+  },
+  "duplicate_audit": {
+    "exact_row_duplicates": 0,
+    "udi_duplicates": 0,
+    "product_id_duplicates": 0,
+    "feature_only_duplicates_count": 0,
+    "feature_plus_label_duplicates_count": 0,
+    "note": "All rows are kept intact to preserve UDI sequence; feature-level duplicates are monitored across sequential splits."
+  },
+  "leakage_checks": {
+    "forbidden_features_excluded": [
+      "UDI",
+      "Product ID",
+      "TWF",
+      "HDF",
+      "PWF",
+      "OSF",
+      "RNF"
+    ],
+    "preprocessing_fit_scope": "Normal observations in train split only (Machine failure == 0)",
+    "oversampling_val_test": false
+  }
+}

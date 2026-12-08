@@ -1,0 +1,46 @@
+{
+  "target_column": "Machine failure",
+  "classes": {
+    "0": "Normal",
+    "1": "Machine failure"
+  },
+  "observation_unit": "Single synthetic industrial machine measurement row indexed by UDI",
+  "primary_metrics": [
+    "Average Precision (PR-AUC)",
+    "ROC-AUC",
+    "Recall at calibrated FPR <= 5%",
+    "FPR actual",
+    "Precision",
+    "F1-Score"
+  ],
+  "usage_limits": "Trained on synthetic UCI AI4I 2020 observations; detects anomalous sensor state at measurement time without claiming root cause, time-to-failure, or real-plant transfer.",
+  "failure_mode_columns_audit_only": {
+    "TWF": "Tool Wear Failure",
+    "HDF": "Heat Dissipation Failure",
+    "PWF": "Power Failure",
+    "OSF": "Overstrain Failure",
+    "RNF": "Random Failure"
+  },
+  "excluded_from_features": [
+    "UDI",
+    "Product ID",
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "model_input_features": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Type"
+  ],
+  "product_types": [
+    "L",
+    "M",
+    "H"
+  ]
+}

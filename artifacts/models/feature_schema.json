@@ -1,0 +1,54 @@
+{
+  "numeric_features": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "categorical_feature": "Type",
+  "product_types_order": [
+    "L",
+    "M",
+    "H"
+  ],
+  "combined_feature_names": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Type_L",
+    "Type_M",
+    "Type_H"
+  ],
+  "scaler": "RobustScaler",
+  "scaler_center_": [
+    300.3,
+    309.7,
+    1509.0,
+    39.7,
+    108.0
+  ],
+  "scaler_scale_": [
+    4.100000000000023,
+    2.5,
+    186.0,
+    13.100000000000001,
+    109.0
+  ],
+  "robust_z_medians_": [
+    300.3,
+    309.7,
+    1509.0,
+    39.7,
+    108.0
+  ],
+  "robust_z_mads_": [
+    2.9652,
+    1.9273800000000167,
+    133.434,
+    9.78515999999999,
+    80.0604
+  ]
+}

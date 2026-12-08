@@ -1,0 +1,59 @@
+{
+  "protocol_name": "sequential_udi_blocks",
+  "fallback_triggered": false,
+  "protocol_note": "Sequential UDI blocks (60% train / 20% val / 20% test) satisfy minimum failure sufficiency (>= 20 failures in val and test).",
+  "order_proxy": "UDI ascending (no physical timestamp interval claimed)",
+  "ratios_requested": {
+    "train": 0.6,
+    "val": 0.2,
+    "test": 0.2
+  },
+  "row_counts_before_split": 10000,
+  "splits": {
+    "train": {
+      "rows": 6000,
+      "normal": 5745,
+      "failure": 255,
+      "failure_rate": 0.0425,
+      "udi_min": 1,
+      "udi_max": 6000,
+      "type_counts": {
+        "L": 3608,
+        "M": 1791,
+        "H": 601
+      }
+    },
+    "val": {
+      "rows": 2000,
+      "normal": 1955,
+      "failure": 45,
+      "failure_rate": 0.0225,
+      "udi_min": 6001,
+      "udi_max": 8000,
+      "type_counts": {
+        "L": 1208,
+        "M": 611,
+        "H": 181
+      }
+    },
+    "test": {
+      "rows": 2000,
+      "normal": 1961,
+      "failure": 39,
+      "failure_rate": 0.0195,
+      "udi_min": 8001,
+      "udi_max": 10000,
+      "type_counts": {
+        "L": 1184,
+        "M": 595,
+        "H": 221
+      }
+    }
+  },
+  "cross_split_audit": {
+    "train_val_feature_overlap": 0,
+    "train_test_feature_overlap": 0,
+    "val_test_feature_overlap": 0
+  },
+  "oversampling_applied": false
+}

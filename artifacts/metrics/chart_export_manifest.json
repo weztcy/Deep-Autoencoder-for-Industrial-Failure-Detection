@@ -1,0 +1,32 @@
+{
+  "kegagalan-per-split.png": {
+    "width_px": 2225,
+    "height_px": 1140,
+    "dpi": 200,
+    "renderer": "matplotlib"
+  },
+  "kurva-rekonstruksi.png": {
+    "width_px": 1983,
+    "height_px": 1123,
+    "dpi": 200,
+    "renderer": "matplotlib"
+  },
+  "distribusi-skor.png": {
+    "width_px": 2031,
+    "height_px": 1163,
+    "dpi": 200,
+    "renderer": "matplotlib"
+  },
+  "precision-recall.png": {
+    "width_px": 2040,
+    "height_px": 1183,
+    "dpi": 200,
+    "renderer": "matplotlib"
+  },
+  "galat-per-sensor.png": {
+    "width_px": 2365,
+    "height_px": 1165,
+    "dpi": 200,
+    "renderer": "matplotlib"
+  }
+}

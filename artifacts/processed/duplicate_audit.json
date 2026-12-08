@@ -1,0 +1,8 @@
+{
+  "exact_row_duplicates": 0,
+  "udi_duplicates": 0,
+  "product_id_duplicates": 0,
+  "feature_only_duplicates_count": 0,
+  "feature_plus_label_duplicates_count": 0,
+  "note": "All rows are kept intact to preserve UDI sequence; feature-level duplicates are monitored across sequential splits."
+}

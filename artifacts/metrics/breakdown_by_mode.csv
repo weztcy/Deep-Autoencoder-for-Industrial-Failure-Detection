@@ -1,0 +1,16 @@
+model,failure_mode,support_mode_rows,support_mode_with_mf1,detected_mode_rows,recall_on_mode_rows,detected_mode_mf1,recall_on_mode_mf1,mean_score_on_mode
+Deep Autoencoder,TWF,10,10,4,0.4,4,0.4,0.22032614052295685
+Deep Autoencoder,HDF,0,0,0,,0,,
+Deep Autoencoder,PWF,10,10,6,0.6,6,0.6,0.35066598653793335
+Deep Autoencoder,OSF,21,21,11,0.5238095238095238,11,0.5238095238095238,0.23028656840324402
+Deep Autoencoder,RNF,0,0,0,,0,,
+Isolation Forest,TWF,10,10,2,0.2,2,0.2,0.02426879581522179
+Isolation Forest,HDF,0,0,0,,0,,
+Isolation Forest,PWF,10,10,1,0.1,1,0.1,0.05753282541149964
+Isolation Forest,OSF,21,21,2,0.09523809523809523,2,0.09523809523809523,0.027355667006797913
+Isolation Forest,RNF,0,0,0,,0,,
+Robust Z-Score,TWF,10,10,2,0.2,2,0.2,2.042359014266407
+Robust Z-Score,HDF,0,0,0,,0,,
+Robust Z-Score,PWF,10,10,4,0.4,4,0.4,3.6101591059477287
+Robust Z-Score,OSF,21,21,3,0.14285714285714285,3,0.14285714285714285,1.6173967477086078
+Robust Z-Score,RNF,0,0,0,,0,,

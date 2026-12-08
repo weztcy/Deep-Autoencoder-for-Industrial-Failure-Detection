@@ -1,0 +1,60 @@
+{
+  "primary_model": "Deep Autoencoder",
+  "selected_bottleneck_dim": 2,
+  "calibration_rule": "Maximize validation recall subject to validation FPR <= 5.00%",
+  "threshold": 0.2165672779083252,
+  "val_fpr_at_threshold": 0.04808184143222506,
+  "val_recall_at_threshold": 0.4444444444444444,
+  "val_precision_at_threshold": 0.17543859649122806,
+  "all_model_thresholds": {
+    "Deep Autoencoder": {
+      "threshold": 0.2165672779083252,
+      "val_recall_at_threshold": 0.4444444444444444,
+      "val_precision_at_threshold": 0.17543859649122806,
+      "val_fpr_at_threshold": 0.04808184143222506,
+      "target_fpr_limit": 0.05
+    },
+    "Isolation Forest": {
+      "threshold": 0.0853161137021744,
+      "val_recall_at_threshold": 0.2,
+      "val_precision_at_threshold": 0.10588235294117647,
+      "val_fpr_at_threshold": 0.03887468030690537,
+      "target_fpr_limit": 0.05
+    },
+    "Robust Z-Score": {
+      "threshold": 2.408246151865084,
+      "val_recall_at_threshold": 0.3111111111111111,
+      "val_precision_at_threshold": 0.12612612612612611,
+      "val_fpr_at_threshold": 0.049616368286445015,
+      "target_fpr_limit": 0.05
+    },
+    "Deep Autoencoder (Numeric-Only)": {
+      "threshold": 0.18640825152397156,
+      "val_recall_at_threshold": 0.3111111111111111,
+      "val_precision_at_threshold": 0.13861386138613863,
+      "val_fpr_at_threshold": 0.044501278772378514,
+      "target_fpr_limit": 0.05
+    },
+    "Isolation Forest (Numeric-Only)": {
+      "threshold": 0.057824145410461325,
+      "val_recall_at_threshold": 0.4222222222222222,
+      "val_precision_at_threshold": 0.16666666666666666,
+      "val_fpr_at_threshold": 0.04859335038363171,
+      "target_fpr_limit": 0.05
+    },
+    "Robust Z-Score (Numeric-Only)": {
+      "threshold": 2.3767616748809814,
+      "val_recall_at_threshold": 0.3111111111111111,
+      "val_precision_at_threshold": 0.12962962962962962,
+      "val_fpr_at_threshold": 0.04808184143222506,
+      "target_fpr_limit": 0.05
+    }
+  },
+  "scored_sensors": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ]
+}

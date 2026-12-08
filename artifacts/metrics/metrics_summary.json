@@ -1,0 +1,137 @@
+{
+  "seed": 42,
+  "selected_neural_model": "Deep Autoencoder",
+  "selected_bottleneck_dim": 2,
+  "best_test_model_by_ap": "Deep Autoencoder",
+  "demo_checkpoint_path": "C:\\Users\\Dimas\\Documents\\ML\\deep-learning\\Deep Autoencoder for Industrial Failure Detection\\artifacts\\models\\best_autoencoder.pt",
+  "threshold_config": {
+    "primary_model": "Deep Autoencoder",
+    "selected_bottleneck_dim": 2,
+    "calibration_rule": "Maximize validation recall subject to validation FPR <= 5.00%",
+    "threshold": 0.2165672779083252,
+    "val_fpr_at_threshold": 0.04808184143222506,
+    "val_recall_at_threshold": 0.4444444444444444,
+    "val_precision_at_threshold": 0.17543859649122806,
+    "all_model_thresholds": {
+      "Deep Autoencoder": {
+        "threshold": 0.2165672779083252,
+        "val_recall_at_threshold": 0.4444444444444444,
+        "val_precision_at_threshold": 0.17543859649122806,
+        "val_fpr_at_threshold": 0.04808184143222506,
+        "target_fpr_limit": 0.05
+      },
+      "Isolation Forest": {
+        "threshold": 0.0853161137021744,
+        "val_recall_at_threshold": 0.2,
+        "val_precision_at_threshold": 0.10588235294117647,
+        "val_fpr_at_threshold": 0.03887468030690537,
+        "target_fpr_limit": 0.05
+      },
+      "Robust Z-Score": {
+        "threshold": 2.408246151865084,
+        "val_recall_at_threshold": 0.3111111111111111,
+        "val_precision_at_threshold": 0.12612612612612611,
+        "val_fpr_at_threshold": 0.049616368286445015,
+        "target_fpr_limit": 0.05
+      },
+      "Deep Autoencoder (Numeric-Only)": {
+        "threshold": 0.18640825152397156,
+        "val_recall_at_threshold": 0.3111111111111111,
+        "val_precision_at_threshold": 0.13861386138613863,
+        "val_fpr_at_threshold": 0.044501278772378514,
+        "target_fpr_limit": 0.05
+      },
+      "Isolation Forest (Numeric-Only)": {
+        "threshold": 0.057824145410461325,
+        "val_recall_at_threshold": 0.4222222222222222,
+        "val_precision_at_threshold": 0.16666666666666666,
+        "val_fpr_at_threshold": 0.04859335038363171,
+        "target_fpr_limit": 0.05
+      },
+      "Robust Z-Score (Numeric-Only)": {
+        "threshold": 2.3767616748809814,
+        "val_recall_at_threshold": 0.3111111111111111,
+        "val_precision_at_threshold": 0.12962962962962962,
+        "val_fpr_at_threshold": 0.04808184143222506,
+        "target_fpr_limit": 0.05
+      }
+    },
+    "scored_sensors": [
+      "Air temperature [K]",
+      "Process temperature [K]",
+      "Rotational speed [rpm]",
+      "Torque [Nm]",
+      "Tool wear [min]"
+    ]
+  },
+  "training_info": {
+    "best_epoch": 10,
+    "epochs_ran": 25,
+    "best_val_normal_mse": 0.09351401031017303,
+    "train_duration_sec": 7.318366800027434,
+    "param_count": 1847
+  },
+  "isolation_forest_duration_sec": 0.6754487000289373,
+  "test_comparison_main": [
+    {
+      "model": "Deep Autoencoder",
+      "feature_budget": "numeric + Type (cond)",
+      "split": "test",
+      "ap": 0.18564022269212985,
+      "roc_auc": 0.8981681245832189,
+      "threshold": 0.2165672779083252,
+      "precision": 0.19791666666666666,
+      "recall": 0.48717948717948717,
+      "f1": 0.28148148148148144,
+      "fpr": 0.03926568077511474,
+      "specificity": 0.9607343192248853,
+      "tp": 19,
+      "fp": 77,
+      "tn": 1884,
+      "fn": 20,
+      "support_total": 2000,
+      "support_failure": 39,
+      "support_normal": 1961
+    },
+    {
+      "model": "Robust Z-Score",
+      "feature_budget": "numeric + Type (cond)",
+      "split": "test",
+      "ap": 0.10192466032270676,
+      "roc_auc": 0.8753775546228377,
+      "threshold": 2.408246151865084,
+      "precision": 0.09411764705882353,
+      "recall": 0.20512820512820512,
+      "f1": 0.12903225806451613,
+      "fpr": 0.03926568077511474,
+      "specificity": 0.9607343192248853,
+      "tp": 8,
+      "fp": 77,
+      "tn": 1884,
+      "fn": 31,
+      "support_total": 2000,
+      "support_failure": 39,
+      "support_normal": 1961
+    },
+    {
+      "model": "Isolation Forest",
+      "feature_budget": "numeric + Type",
+      "split": "test",
+      "ap": 0.04768730626357692,
+      "roc_auc": 0.771610507459564,
+      "threshold": 0.0853161137021744,
+      "precision": 0.05555555555555555,
+      "recall": 0.10256410256410256,
+      "f1": 0.07207207207207207,
+      "fpr": 0.03467618561958185,
+      "specificity": 0.9653238143804181,
+      "tp": 4,
+      "fp": 68,
+      "tn": 1893,
+      "fn": 35,
+      "support_total": 2000,
+      "support_failure": 39,
+      "support_normal": 1961
+    }
+  ]
+}

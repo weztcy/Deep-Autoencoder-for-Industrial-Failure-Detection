@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "device": "cpu",
+  "cuda_available": false,
+  "gpu_name": null,
+  "python_version": "3.12.10",
+  "os": "Windows 11",
+  "torch_version": "2.15.0+cpu",
+  "sklearn_version": "1.9.1",
+  "pandas_version": "3.1.2",
+  "numpy_version": "2.5.5",
+  "train_normal_rows": 5745,
+  "val_rows": 2000,
+  "val_normal_rows": 1955,
+  "test_rows": 2000,
+  "ae_hyperparameters": {
+    "hidden_dims": [
+      32,
+      16
+    ],
+    "bottleneck_dim": 2,
+    "dropout": 0.05,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "max_epochs": 150,
+    "early_stopping_patience": 15,
+    "min_delta": 1e-05
+  },
+  "ae_training_info": {
+    "best_epoch": 10,
+    "epochs_ran": 25,
+    "best_val_normal_mse": 0.09351401031017303,
+    "train_duration_sec": 7.318366800027434,
+    "param_count": 1847
+  },
+  "ae_numeric_ablation_info": {
+    "best_epoch": 85,
+    "epochs_ran": 100,
+    "best_val_normal_mse": 0.06698302179574966,
+    "train_duration_sec": 26.630997200030833,
+    "param_count": 1703
+  }
+}
